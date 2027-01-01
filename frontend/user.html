@@ -143,14 +143,22 @@
         }
       }
 
+      #goal-setter label {
+        display: block;
+        margin-bottom: 0.35rem;
+        color: var(--text);
+        font-family: "Fira Code", monospace;
+        font-size: 0.82rem;
+      }
+
       .goal-input-wrapper {
         display: flex;
-        margin-top: 1rem;
         gap: 0.5rem;
       }
 
       .goal-input {
         flex: 1;
+        min-width: 0;
         background: rgba(0, 0, 0, 0.3);
         border: 1px solid var(--border);
         color: var(--text-light);
@@ -515,6 +523,7 @@
               >
                 $ set weekly target
               </div>
+              <label for="goal-metric">Weekly goal difficulty</label>
               <div style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem">
                 <select
                   id="goal-metric"
@@ -527,6 +536,7 @@
                   <option value="hard">HARD</option>
                 </select>
               </div>
+              <label for="goal-target-input">Problems per week</label>
               <div class="goal-input-wrapper">
                 <input
                   id="goal-target-input"
